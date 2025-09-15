@@ -18,7 +18,7 @@ const App = () => {
     setTodoList([...todoList, newTodo]);
     setTodoTitle("");
   };
-  const removeHandler = (todoId) => {
+  const removeHandler = (todoId) => {n
     setTodoList(todoList.filter((todo) => todo.id !== todoId));
   };
   const updateHandler = (todoId) => {
